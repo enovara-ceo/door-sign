@@ -1,0 +1,8 @@
+# Yours alone: your strip's address and your contact details
+config.json
+# Made on your computer: the Python environment, the sign GIFs, scratch files
+.venv/
+signs/
+.build/
+__pycache__/
+.DS_Store

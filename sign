@@ -1,0 +1,7 @@
+#!/bin/zsh
+# Shortcut for Mac and Linux, and what the Mac menu bar helper calls:
+#   ./sign meeting      ./sign off      ./sign list      ...anything  python3 doorsign.py  takes.
+here=${0:A:h}
+py=$here/.venv/bin/python
+[[ -x $py ]] || py=python3
+exec $py $here/doorsign.py "$@"
